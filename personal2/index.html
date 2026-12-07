@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mekhroj Musurmonov: Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="image.png" type="image/x-icon">
+</head>
+
+<body>
+    <nav>
+        <a href="https://github.com/mekhroj-m"> <i class="fa-brands fa-github"></i> Github</a>
+        <a href="https://youtube.com/mekhroj.m"> <i class="fa-brands fa-youtube"></i> Youtube</a>
+        <a href="https://instagram.com/mekhrojm"> <i class="fa-brands fa-square-instagram"></i> Instagram</a>
+        <a href="https://t.me/mekhrojm"> <i class="fa-brands fa-telegram"></i> Telegram</a>
+    </nav>
+    <header>
+        <div>
+            <h1>Mekhroj Musurmonov: Young Software Developer</h1>
+
+            <p>Mekhroj Musurmonov is a 12-year-old self-taught programmer. He is teaching himself web development with
+                HTML,
+                CSS, JavaScript, Git, and some Python and React. Outside of code he loves playing football too. ⚽️</p>
+        </div>
+
+        <img src="assets/photo.png" alt="" style="width: 200px; height: 300px;">
+
+    </header>
+    <hr>
+
+    <section id="project1">
+        <h3>Build PC</h3>
+        <p>Interactive app to build a desktop computer with a button using ElectronJS</p>
+        <div class="video-link" data-link="https://www.instagram.com/reel/Dgqbpv0h2JT/?fqnt=aWs1anZtNDMzYmEz">
+            <video src="assets/build-pc.mp4" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+                class="hero-video" style="width: 40%;"></video>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="project2">
+        <h3>Calculator</h3>
+        <p>A web-based calculator app that performs basic arithmetic operations through a clean, intuitive button-based
+            interface.</p>
+        <div class="video-link" data-link="https://www.instagram.com/reel/DgnuMfDpOkh/?evlk=MWwzdHgybnh5bmE5dQ==">
+            <video src="assets/calculator.mp4" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+                class="hero-video" style="width: 30%;"></video>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="project3">
+        <h3>Notepad</h3>
+        <p>A web-based notepad with a clean, distraction-free text editor and persistent local storage.</p>
+        <div class="video-link" data-link="https://splendid-starlight-385afd.netlify.app">
+            <video src="assets/notepad.mp4" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+                class="hero-video"></video>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="project4">
+        <h3>Team Finder</h3>
+        <p>A web-based sport team finder that displays detailed info including name, sport, league, stadium, and
+            history.</p>
+        <div class="video-link" data-link="https://spectacular-faloodeh-6d9c2c.netlify.app">
+            <video src="assets/team-finder.mp4" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+                class="hero-video"></video>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="project5">
+        <h3>Terminal</h3>
+        <p>A web-based terminal with command input and output display with a secret command!</p>
+        <div class="video-link" data-link="https://effortless-stardust-f300dd.netlify.app">
+            <video src="assets/terminal.mp4" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+                class="hero-video"></video>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="project6">
+        <h3>Todo List</h3>
+        <p>A web-based todo list with adding and clearing</p>
+        <div class="video-link" data-link="https://gleeful-rolypoly-753835.netlify.app">
+            <video src="assets/todolist.mp4" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+                class="hero-video"></video>
+        </div>
+    </section>
+
+    <hr>
+
+    <h4 style="margin: 50px; text-align: center;">Thanks for coming to my website 💚</h4>
+        <script>
+        document.querySelectorAll(".video-link").forEach(el => {
+            const link = el.dataset.link;
+            if (!link) return;
+            el.style.cursor = "pointer";
+            el.addEventListener("click", () => window.open(link, "_blank"));
+        });
+    </script>˝
+</body>
+
+</html>
